@@ -1,5 +1,11 @@
-## Hi there 👋
+## Hi, I'm Aryan Madhok 👋
 
+Second-year B.Tech student specializing in AI/ML.
+
+- 🔭 Currently learning: Python, Git and machine learning
+- 🤖 Next up: building apps with the Claude API
+- 🔐 Interested in: AI security
+- 📫 Reach me: 
 <!--
 **Aryanmadhok/Aryanmadhok** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
